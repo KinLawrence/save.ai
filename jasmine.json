@@ -1,0 +1,6 @@
+{
+  "spec_dir": "tests/jasmine",
+  "spec_files": ["**/*.spec.js"],
+  "helpers": [],
+  "random": false
+}

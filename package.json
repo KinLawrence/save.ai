@@ -1,0 +1,33 @@
+{
+  "name": "tokenlean-tests",
+  "version": "1.0.0",
+  "description": "TokenLean test suite — Jest, Mocha, Cypress, Playwright, Jasmine",
+  "private": true,
+  "scripts": {
+    "test:jest": "jest --config jest.config.js",
+    "test:mocha": "mocha tests/mocha/**/*.test.js",
+    "test:jasmine": "jasmine --config=jasmine.json",
+    "test:cypress": "cypress run --component",
+    "test:playwright": "playwright test",
+    "test:all": "npm run test:jest && npm run test:mocha && npm run test:jasmine"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "jest-environment-jsdom": "^29.7.0",
+    "@testing-library/react": "^14.1.2",
+    "@testing-library/jest-dom": "^6.1.4",
+    "@testing-library/user-event": "^14.5.1",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "@babel/core": "^7.23.0",
+    "@babel/preset-env": "^7.23.0",
+    "@babel/preset-react": "^7.22.0",
+    "babel-jest": "^29.7.0",
+    "mocha": "^10.2.0",
+    "chai": "^4.3.10",
+    "cypress": "^13.6.0",
+    "@playwright/test": "^1.40.0",
+    "jasmine": "^5.1.0",
+    "lucide-react": "^0.294.0"
+  }
+}
