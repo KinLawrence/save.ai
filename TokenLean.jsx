@@ -157,7 +157,7 @@ please kindly let the user know that you do not have the
 information rather than guessing or making something up.`,
         after: `You are a concise, accurate assistant.
 If you don't know, say so — don't guess.`,
-        savings: '−78% tokens'
+        savings: '−83.33% tokens'
     },
     {
         title: 'Replacing context stuffing with RAG',
@@ -784,7 +784,7 @@ export default function App() {
                         <div className="mt-16 p-6 rounded-xl bg-gradient-to-r from-emerald-900/20 to-cyan-900/20 border border-emerald-500/20 flex flex-col sm:flex-row items-center justify-between gap-6">
                             <div>
                                 <h4 className="text-lg font-semibold text-white mb-2">See what your "before" looks like.</h4>
-                                <p className="text-slate-400">We'll diff one of your prompts live on a free 30-min call.</p>
+                                <p className="text-slate-400">We'll diff one of your prompts live on a free 15-min call.</p>
                             </div>
                             <button
                                 onClick={() => navigate('book')}
@@ -879,7 +879,7 @@ export default function App() {
                         <div className="mt-10 grid sm:grid-cols-3 gap-4 text-center">
                             <div className="p-5 rounded-xl bg-slate-900/40 border border-slate-800">
                                 <Calendar className="text-emerald-400 mx-auto mb-2" size={22} />
-                                <div className="text-sm text-slate-300 font-medium">30 minutes</div>
+                                <div className="text-sm text-slate-300 font-medium">15 minutes</div>
                                 <div className="text-xs text-slate-500">Quick and focused</div>
                             </div>
                             <div className="p-5 rounded-xl bg-slate-900/40 border border-slate-800">
